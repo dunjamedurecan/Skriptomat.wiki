@@ -1,38 +1,47 @@
 TO DO 
 
 #Dnevnik sastajanja
-_**Kontinuirano osvježavanje**_
 
-U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
-Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
 1. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
+* Datum: 10. listopada 2025.
+* Prisustvovali: L.Laušić, D.Međurečan, L.Pratljačić, D.Jovanović, J.Miličić, M.Smud
 * Teme sastanka:
-> * opis prve teme npr.
->> * LOŠE dogovor načina komunikacije 
->> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
-> * opis druge teme
-> * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
+> * uspostavljena Whatsapp grupa svih članova
+> * prijedlog teme 
+> * predstavljanje teme asistentici i demonstratoru
+> * uspostavljena Discord grupa svih članova
 2. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
+* Datum: 17. listopada 2025.
+* Prisustvovali: L.Laušić, D.Međurečan, L.Pratljačić, D.Jovanović, J.Miličić, M.Smud
 * Teme sastanka:
-> * opis prve teme
-> * opis druge teme
+> * uspostava GitHuba i Wiki
+> * upoznavanje s git tehnologijom
+> * podjela uloga
+3. sastanak
+* Datum: 24. listopada 2025.
+* Prisustvovali: L.Laušić, D.Međurečan, L.Pratljačić, D.Jovanović, J.Miličić, M.Smud
+* Teme sastanka:
+> * odabir tehnologija
+4. sastanak
+* Datum: 31. listopada 2025.
+* Prisustvovali: L.Laušić, D.Međurečan, L.Pratljačić, D.Jovanović, J.Miličić, M.Smud
+* Teme sastanka:
+> * modeliranje funkcijskih i nefunkcijskih zahtjeva
+> * prezentiranje zahtjeva asistentici i demonstratoru
+5. sastanak
+* Datum: 7. studenog 2025.
+* Prisustvovali: L.Laušić, D.Međurečan, L.Pratljačić, D.Jovanović, J.Miličić, M.Smud
+* Teme sastanka:
+> * oblikovanje arhitekture sustava
+6. sastanak
+* Datum: 7. studenog 2025.
+* Prisustvovali: L.Laušić, D.Međurečan, L.Pratljačić, D.Jovanović, J.Miličić, M.Smud
+* Teme sastanka:
+> * implementacija osnovnih funkcionalnosti
 
 # Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
 
 # Tablica aktivnosti
-
-_**Kontinuirano osvježavanje**_
-
-Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
 
 * Upravljanje projektom
 * Opis projektnog zadatka
