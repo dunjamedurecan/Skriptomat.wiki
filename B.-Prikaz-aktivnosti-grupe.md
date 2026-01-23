@@ -99,8 +99,8 @@
 | Dnevnik sastajanja | | 2 | | | |
 | Zaključak i budući rad| | 1 | | | | |
 | Popis literature | | 0.5 | | | | |
-| FE dio aplikacije| 60 | |  | 65 | 75 | 10 |
-| BE dio aplikacije | 100 | | | 80 | 75 | 70 |
+| FE dio aplikacije| 60 | |  | 65 | 75 | 7 |
+| BE dio aplikacije | 100 | | | 80 | 75 | 100 |
 | Izrada baze podataka | 8 | | 15 | 5 | 10 | |
 | Spajanje s bazom podataka| 6 | | 10 | 3 | 5 | |
 |Izrada prezentacije | | 2.5 | | | | |
