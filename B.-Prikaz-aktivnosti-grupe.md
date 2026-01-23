@@ -113,6 +113,9 @@ projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. D
 za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
 na stavku Contributors.
 
+<img width="1200" height="512" alt="Commits over time" src="https://github.com/user-attachments/assets/8b9403ad-f7ce-4313-a2ae-6e822fb56249" />
+
+
 
 <img width="1200" height="256" alt="DanielaJovanovic&#39;s Commits" src="https://github.com/user-attachments/assets/b5b03a03-9079-4946-8f2e-ad265a3496b3" />
 <img width="1200" height="256" alt="dunjamedurecan&#39;s Commits" src="https://github.com/user-attachments/assets/7652771a-8e6b-488b-bda6-94eefdafce4a" />
