@@ -1,6 +1,4 @@
-TO DO 
-
-#Dnevnik sastajanja
+## Dnevnik sastajanja
 
 1. sastanak
 * Datum: 10. listopada 2025.
@@ -38,8 +36,45 @@ TO DO
 * Prisustvovali: L.Laušić, D.Međurečan, L.Pratljačić, D.Jovanović, J.Miličić, M.Smud
 * Teme sastanka:
 > * implementacija osnovnih funkcionalnosti
+7. sastanak
+* Datum: 14. studenog 2025.
+* Prisustvovali: L.Laušić, D.Međurečan, L.Pratljačić, D.Jovanović, J.Miličić, M.Smud
+* Teme sastanka:
+> * osnovno ispitivanje implementiranih funkcionalnosti
+> * demonstracija inicijalne funkcionalnosti
+> * objavljivanje aplikacije na javnom poslužitelju
+8. sastanak
+* Datum: 12. prosinca 2025.
+* Prisustvovali: L.Laušić, D.Međurečan, L.Pratljačić, D.Jovanović, J.Miličić, M.Smud
+* Teme sastanka:
+> * analiza napravljenog
+> * planiranje sljedećeg koraka
+9. sastanak
+* Datum: 19. prosinca 2025.
+* Prisustvovali: L.Laušić, D.Međurečan, L.Pratljačić, D.Jovanović, J.Miličić, M.Smud
+* Teme sastanka:
+> * implementacija ključnih funkc. zahtjeva
+> * definiranje ispitnih slučajeva
+10. sastanak
+* Datum: 9. siječnja 2026.
+* Prisustvovali: L.Laušić, D.Međurečan, L.Pratljačić, D.Jovanović, J.Miličić, M.Smud
+* Teme sastanka:
+> * iterativna implementacija i kontinuirano ispitivanje
+> * analiza implementacije
+11. sastanak
+* Datum: 16. siječnja 2026.
+* Prisustvovali: L.Laušić, D.Međurečan, L.Pratljačić, D.Jovanović, J.Miličić, M.Smud
+* Teme sastanka:
+> * provođenje ispitivanja aplikacije
+> * dokumentiranje ispitivanja programske potpore
+12. sastanak
+* Datum: 23. siječnja 2026.
+* Prisustvovali: L.Laušić, D.Međurečan, L.Pratljačić, D.Jovanović, J.Miličić, M.Smud
+* Teme sastanka:
+> * završavanje implementacije
+> * završena projektna dokumentacija
+> * puštanje završne inačice na javni poslužitelj
 
-# Plan rada
 
 # Tablica aktivnosti
 
@@ -79,9 +114,5 @@ za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Reposito
 na stavku Contributors.
 
 # Kjučni izazovi i rješenja
-
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
-
+Najveći izazov predstavljalo je učenje i snalaženje u različitim tehnologijama, kao i usklađivanje vremena potrebnog za izradu projekta s ostalim obavezama. Neki od problema na koje smo naišli tijekom izrade: preuzimanje skripti, plaćanje PayPalom, integracija chata, dolazak obavijesti. Uz puno truda uspjeli smo riješiti sve probleme.
 
