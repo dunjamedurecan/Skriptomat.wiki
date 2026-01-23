@@ -79,30 +79,30 @@
 # Tablica aktivnosti
 | Aktivnost | D. Međurečan | L. Laušić | L. Pratljačić | D. Jovanović | J. Miličić | M. Smud |
 | ---- |:------- |:------- |:------- |:------- |:------- |:------- |
-| Upravljanje projektom | 4 |  |  |  |  |  |
-|Opis projektnog zadatka | 1 | | | | | |
+| Upravljanje projektom | 4 |  |  |  | 15 |  |
+|Opis projektnog zadatka | 1 | | | | 1 | |
 | Funkcionalni zahtjevi| 2 | | | | | |
 | Opis pojedinih obrazaca | | | | | | |
 | Dijagram obrazaca | | | | | | |
 | Sekvencijski dijagrami| | | | | | |
 | Opis ostalih zahtjeva | | | | | | |
-|Arhitektura i dizajn sustava| | | | | | |
-| Baza podataka | | | | | | |
+|Arhitektura i dizajn sustava| | | | | 5 | |
+| Baza podataka | | | | | 5 | |
 |Dijagram razreda| 4 | | | | | |
 | Dijagram stanja| | | | | | |
 | Dijagram aktivnosti| | | | | | |
 | Dijagram komponenti | | | | | | |
 | Korištene tehnologije i alati | 0.5 | | | | | |
-| Ispitivanje programskog rješenja| | | | | | |
+| Ispitivanje programskog rješenja| | | | | 5 | |
 | Dijagram razmještaja| | | | | | |
 | Upute za puštanje u pogon| | | | | | |
 | Dnevnik sastajanja | | | | | |
 | Zaključak i budući rad| | | | | | |
 | Popis literature | | | | | | |
-| FE dio aplikacije| 60 | | | | | |
-| BE dio aplikacije | 100 | | | | | |
-| Izrada baze podataka | 8 | | | | | |
-| Spajanje s bazom podataka| 6 | | | | | |
+| FE dio aplikacije| 60 | | | | 75 | |
+| BE dio aplikacije | 100 | | | | 75 | |
+| Izrada baze podataka | 8 | | | | 10 | |
+| Spajanje s bazom podataka| 6 | | | | 5 | |
 |Izrada prezentacije | | | | | | |
 
 
