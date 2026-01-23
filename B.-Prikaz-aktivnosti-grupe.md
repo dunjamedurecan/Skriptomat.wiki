@@ -98,7 +98,7 @@
 | Upute za puštanje u pogon| | | | | | |
 | Dnevnik sastajanja | | 2 | | | |
 | Zaključak i budući rad| | 1 | | | | |
-| Popis literature | | | | | | |
+| Popis literature | | 0.5 | | | | |
 | FE dio aplikacije| 60 | | | 65 | 75 | |
 | BE dio aplikacije | 100 | | | 80 | 75 | |
 | Izrada baze podataka | 8 | | | 5 | 10 | |
