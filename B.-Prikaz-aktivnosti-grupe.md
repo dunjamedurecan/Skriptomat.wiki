@@ -113,6 +113,15 @@ projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. D
 za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
 na stavku Contributors.
 
+
+<img width="1200" height="256" alt="DanielaJovanovic&#39;s Commits" src="https://github.com/user-attachments/assets/b5b03a03-9079-4946-8f2e-ad265a3496b3" />
+<img width="1200" height="256" alt="dunjamedurecan&#39;s Commits" src="https://github.com/user-attachments/assets/7652771a-8e6b-488b-bda6-94eefdafce4a" />
+<img width="1200" height="256" alt="lealausic&#39;s Commits" src="https://github.com/user-attachments/assets/ab63e625-6626-46f8-bfe4-fe5e85bf43a1" />
+
+<img width="1200" height="256" alt="TekYak&#39;s Commits" src="https://github.com/user-attachments/assets/540cbb4a-94c5-4898-a299-4fa146ea4be3" />
+
+Dio commit-ova nije vidljiv u GitHub statistici jer su napravljeni s email adresama koje nisu bile povezane s GitHub računima u trenutku commit-a. Stvarni doprinos svih članova tima vidljiv je kroz commit history repozitorija.
+
 # Kjučni izazovi i rješenja
 Najveći izazov predstavljalo je učenje i snalaženje u različitim tehnologijama, kao i usklađivanje vremena potrebnog za izradu projekta s ostalim obavezama. Neki od problema na koje smo naišli tijekom izrade: preuzimanje skripti, plaćanje PayPalom, integracija chata, dolazak obavijesti. Uz puno truda uspjeli smo riješiti sve probleme.
 
