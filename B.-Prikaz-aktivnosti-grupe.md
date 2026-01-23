@@ -77,8 +77,9 @@
 
 
 # Tablica aktivnosti
+| Aktivnost | D. Međurečan | L. Laušić | L. Pratljačić | D. Jovanović | J. Miličić | M. Smud |
+| Upravljanje projektom |  |  |  |  |  |  |
 
-* Upravljanje projektom
 * Opis projektnog zadatka
 * Funkcionalni zahtjevi
 * Opis pojedinih obrazaca
